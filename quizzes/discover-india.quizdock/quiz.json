@@ -1,0 +1,568 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover India",
+    "slug": "discover-india",
+    "description": "Sample quiz — geography, history and culture of India.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "india"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about *Bhārat* — from the Himalayas to the backwaters of Kerala."
+      },
+      "background": {
+        "image": "media/taj-mahal.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of India?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/india-gate.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "New Delhi, part of the vast Delhi metropolis, is the seat of India’s government."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Mumbai",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "New Delhi",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Kolkata",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Bengaluru",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Bengal tiger is India’s national animal.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "India is home to most of the world’s wild tigers."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "How tall is the Qutb Minar, in metres? Closest answer wins.",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 73,
+        "numericTolerance": 2
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/qutb-minar.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Begun around 1200 in Delhi, the red-sandstone tower rises about 73 m."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these monuments is the Taj Mahal?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Emperor Shah Jahan built it in Agra in the 17th century, in memory of his wife Mumtaz Mahal."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/sacre-coeur.webp",
+          "alt": "A white basilica with domes on top of a hill, behind trees",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/us-capitol.webp",
+          "alt": "A white columned building with a large dome, in the morning light",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/st-pauls.webp",
+          "alt": "A grey stone dome with a golden cross on top, above a ring of columns",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "media": "media/taj-mahal-choice.webp",
+          "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these are Indian dishes?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/thali.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Paella is a rice dish from Valencia, in Spain."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Biryani",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Paella",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Masala dosa",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Butter chicken",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Which sacred river flows past the ghats of Varanasi?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/varanasi.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Pilgrims bathe in the Ganges — the Ganga — from Varanasi’s riverside steps."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Ganges",
+        "Ganga"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "textMedia",
+      "zones": {
+        "columns": [
+          {
+            "title": "Tea country",
+            "text": "In the Himalayan foothills, *Darjeeling* gives its name to one of the world’s most famous teas."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#166534",
+            "#052e16"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/darjeeling-tea.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which desert lies in north-western India?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Thar, or Great Indian Desert, covers a large part of Rajasthan."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Gobi",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Kalahari",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Thar",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Atacama",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "struck": true
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these Indian cities from north to south.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Kochi",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Delhi",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Bengaluru",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Kolkata",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which Indian city is the home of Bollywood?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "The B stands for its former name, Bombay.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The name blends Bombay, Mumbai’s former name, with Hollywood."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Chennai",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Kolkata",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Hyderabad",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Mumbai",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Ganges flows into the Arabian Sea.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Ganges ends in the Bay of Bengal, through a vast delta."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which Indian experience would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "Sunrise at the Taj Mahal",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Houseboat in Kerala",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Camel ride in the Thar",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Tea in Darjeeling",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "Satyameva Jayate — truth alone triumphs.",
+        "source": "India’s national motto, from the *Mundaka Upanishad*"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#166534",
+            "#052e16"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/taj-mahal.webp": {
+      "name": "taj-mahal.webp",
+      "alt": "The Taj Mahal reflected in its long garden pool",
+      "credit": "Arian Zwegers · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/india-gate.webp": {
+      "name": "india-gate.webp",
+      "alt": "India Gate, a tall stone arch at the end of a wide avenue in New Delhi",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/qutb-minar.webp": {
+      "name": "qutb-minar.webp",
+      "alt": "The Qutb Minar, a fluted red-sandstone tower, under a blue sky",
+      "credit": "Raghith · CC0 · Wikimedia Commons"
+    },
+    "media/taj-mahal-choice.webp": {
+      "name": "taj-mahal-choice.webp",
+      "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+      "credit": "David Castor · Public domain · Wikimedia Commons"
+    },
+    "media/sacre-coeur.webp": {
+      "name": "sacre-coeur.webp",
+      "alt": "A white basilica with domes on top of a hill, behind trees",
+      "credit": "HJ Mitchell · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/us-capitol.webp": {
+      "name": "us-capitol.webp",
+      "alt": "A white columned building with a large dome, in the morning light",
+      "credit": "U.S. House of Representatives · Public domain · Wikimedia Commons"
+    },
+    "media/st-pauls.webp": {
+      "name": "st-pauls.webp",
+      "alt": "A grey stone dome with a golden cross on top, above a ring of columns",
+      "credit": "Julian Herzog · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/thali.webp": {
+      "name": "thali.webp",
+      "alt": "A round steel tray with rice, curries in small bowls and papadum",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/varanasi.webp": {
+      "name": "varanasi.webp",
+      "alt": "Stone steps and moored boats along the river at Varanasi",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/darjeeling-tea.webp": {
+      "name": "darjeeling-tea.webp",
+      "alt": "Rows of tea bushes on a hillside in the Darjeeling hills",
+      "credit": "Tirthankar Gupta · CC BY 2.0 · Wikimedia Commons"
+    }
+  }
+}

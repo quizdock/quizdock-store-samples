@@ -1,0 +1,619 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover Italy",
+    "slug": "discover-italy",
+    "description": "Sample quiz — geography, history and culture of Italy.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "italy"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about *il Bel Paese* — from the Alps to Sicily."
+      },
+      "background": {
+        "image": "media/colosseum.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of Italy?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/rome.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Rome, on the Tiber, has been Italy’s capital since 1871."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Milan",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Rome",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Naples",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Turin",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Italy completely surrounds two independent countries.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "San Marino and Vatican City are both enclaves within Italy."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "In which year AD did Vesuvius bury Pompeii? Closest answer wins.",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 79,
+        "numericTolerance": 0
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/vesuvius.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "It was in the first century, under Emperor Titus.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The eruption of AD 79 buried Pompeii under metres of ash."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these is the Leaning Tower of Pisa?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The tower began to lean during its construction in the 12th century, on soft ground."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/big-ben.webp",
+          "alt": "A tall clock tower beside a Gothic palace",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/giralda.webp",
+          "alt": "A brick bell tower with a lattice pattern above a cathedral",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/belem-tower.webp",
+          "alt": "A small stone fortress tower by a river",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "media": "media/pisa-tower.webp",
+          "alt": "A round white marble bell tower with tiers of arches",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these islands belong to Italy?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Corsica, just north of Sardinia, belongs to France."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Sicily",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Corsica",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Sardinia",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Elba",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Which Italian city is built on more than 100 small islands in a lagoon?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/venice.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Venice’s islands are linked by around 400 bridges."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Venice",
+        "Venezia"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "mediaText",
+      "zones": {
+        "columns": [
+          {},
+          {
+            "title": "Born in Naples",
+            "text": "Pizza Margherita wears the colours of the Italian flag: tomato, mozzarella and basil."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#166534",
+            "#7f1d1d"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/pizza.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Who painted the ceiling of the Sistine Chapel?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/sistine-ceiling.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "He also sculpted the David in Florence.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Michelangelo painted it between 1508 and 1512."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Raphael",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Leonardo da Vinci",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Michelangelo",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Botticelli",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these Italian cities from north to south.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Rome",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Milan",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Palermo",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Florence",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which is the longest river in Italy?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Po flows about 650 km from the Alps to the Adriatic Sea."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Tiber",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Arno",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Adige",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Po",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "In which city is the famous opera house La Scala?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "La Scala opened in Milan in 1778."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Milan",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Venice",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Rome",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Naples",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Tiber is the river that flows through Milan.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Tiber flows through Rome; Milan lies in the plain of the Po."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which Italian treat would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "Pizza",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Pasta",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Risotto",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Gelato",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "title",
+      "zones": {
+        "title": "Grazie e arrivederci!"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#166534",
+            "#7f1d1d"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/colosseum.webp": {
+      "name": "colosseum.webp",
+      "alt": "The Colosseum in Rome, its arches lit at dusk",
+      "credit": "Wilfredor · CC0 · Wikimedia Commons"
+    },
+    "media/rome.webp": {
+      "name": "rome.webp",
+      "alt": "The Tiber in Rome, with an arched bridge and a great dome behind",
+      "credit": "Jean-Pol GRANDMONT · CC BY 3.0 · Wikimedia Commons"
+    },
+    "media/vesuvius.webp": {
+      "name": "vesuvius.webp",
+      "alt": "Mount Vesuvius rising beyond the ruined walls of Pompeii",
+      "credit": "Jebulon · CC0 · Wikimedia Commons"
+    },
+    "media/big-ben.webp": {
+      "name": "big-ben.webp",
+      "alt": "A tall clock tower beside a Gothic palace",
+      "credit": "CAPTAIN RAJU · CC0 · Wikimedia Commons"
+    },
+    "media/giralda.webp": {
+      "name": "giralda.webp",
+      "alt": "A brick bell tower with a lattice pattern above a cathedral",
+      "credit": "Daderot · CC0 · Wikimedia Commons"
+    },
+    "media/belem-tower.webp": {
+      "name": "belem-tower.webp",
+      "alt": "A small stone fortress tower by a river",
+      "credit": "Neil · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/pisa-tower.webp": {
+      "name": "pisa-tower.webp",
+      "alt": "A round white marble bell tower with tiers of arches",
+      "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
+    },
+    "media/venice.webp": {
+      "name": "venice.webp",
+      "alt": "A gondola on the Grand Canal in Venice, a domed church behind",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/pizza.webp": {
+      "name": "pizza.webp",
+      "alt": "A pizza topped with tomatoes, mozzarella and basil leaves",
+      "credit": "jeffreyw · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/sistine-ceiling.webp": {
+      "name": "sistine-ceiling.webp",
+      "alt": "The painted ceiling of the Sistine Chapel, full of figures",
+      "credit": "Aaron Logan · CC BY 2.5 · Wikimedia Commons"
+    }
+  }
+}

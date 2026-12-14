@@ -1,0 +1,564 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover Spain",
+    "slug": "discover-spain",
+    "description": "Sample quiz — geography, history and culture of Spain.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "spain"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about *España* — from the Pyrenees to the Canary Islands."
+      },
+      "background": {
+        "image": "media/seville.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of Spain?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/madrid.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Madrid, in the centre of the Iberian Peninsula, is the largest city in Spain."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Barcelona",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Madrid",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Seville",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Valencia",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Canary Islands lie in the Mediterranean Sea.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Canary Islands lie in the Atlantic Ocean, off the northwest coast of Africa."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "How tall is Mount Teide, the highest mountain in Spain, in metres? Closest answer wins.",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 3715,
+        "numericTolerance": 20
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/teide.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Teide, a volcano on Tenerife, rises to 3,715 m."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these is the Sagrada Família?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Gaudí’s basilica in Barcelona has been under construction since 1882."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/milan-cathedral.webp",
+          "alt": "A white marble Gothic façade with many spires",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/sagrada-familia.webp",
+          "alt": "A basilica with tall spires rising above a city by the sea",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "media": "media/st-basils.webp",
+          "alt": "A church with colourful onion domes",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "media": "media/cologne-cathedral.webp",
+          "alt": "A dark Gothic cathedral tower seen from below",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these are traditional Spanish dishes?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/paella.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Goulash is a stew from Hungary."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Paella",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Gazpacho",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Goulash",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Tortilla de patatas",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Which Spanish painter, born in Málaga, co-founded Cubism?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "He painted *Guernica* in 1937.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Pablo Picasso was born in Málaga in 1881 and co-founded Cubism with Georges Braque."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Picasso",
+        "Pablo Picasso"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTextMedia",
+      "zones": {
+        "title": "Flamenco",
+        "text": "Born in Andalusia, flamenco joined UNESCO’s list of intangible heritage in 2010."
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#9a3412",
+            "#431407"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/flamenco.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which palace and fortress overlooks the city of Granada?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/alhambra.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Alhambra was built mainly by the Nasrid dynasty in the 13th and 14th centuries."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "El Escorial",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Royal Palace of Madrid",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Alhambra",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Alcázar of Segovia",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these Spanish cities from north to south.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Seville",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Bilbao",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Valencia",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Madrid",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which Spanish city hosted the 1992 Summer Olympics?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Barcelona hosted the Games in 1992, the same year Seville held a World’s Fair."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Seville",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Madrid",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Valencia",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Barcelona",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Don Quixote was written by Miguel de Cervantes.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The first part of the novel was published in 1605."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which Spanish experience would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "A tapas tour",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "A flamenco show",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "A beach on the Costa Brava",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Visiting the Alhambra",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "Traveller, there is no road; the road is made by walking.",
+        "source": "Antonio Machado, *Campos de Castilla*, 1912"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#9a3412",
+            "#431407"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/seville.webp": {
+      "name": "seville.webp",
+      "alt": "The arcades and towers of the Plaza de España in Seville, by a canal",
+      "credit": "Wzwz at German Wikipedia · Public domain · Wikimedia Commons"
+    },
+    "media/madrid.webp": {
+      "name": "madrid.webp",
+      "alt": "The Gran Vía avenue in Madrid lined with grand buildings",
+      "credit": "Felipe Gabaldón · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/teide.webp": {
+      "name": "teide.webp",
+      "alt": "A snow-capped volcano above a landscape of dark lava",
+      "credit": "oatsy40 · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/milan-cathedral.webp": {
+      "name": "milan-cathedral.webp",
+      "alt": "A white marble Gothic façade with many spires",
+      "credit": "2alessio8 · CC BY 3.0 · Wikimedia Commons"
+    },
+    "media/sagrada-familia.webp": {
+      "name": "sagrada-familia.webp",
+      "alt": "A basilica with tall spires rising above a city by the sea",
+      "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
+    },
+    "media/st-basils.webp": {
+      "name": "st-basils.webp",
+      "alt": "A church with colourful onion domes",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/cologne-cathedral.webp": {
+      "name": "cologne-cathedral.webp",
+      "alt": "A dark Gothic cathedral tower seen from below",
+      "credit": "Acediscovery · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/paella.webp": {
+      "name": "paella.webp",
+      "alt": "A pan of yellow rice with mussels, peppers and peas",
+      "credit": "Wilfredor · CC0 · Wikimedia Commons"
+    },
+    "media/flamenco.webp": {
+      "name": "flamenco.webp",
+      "alt": "A painting of two flamenco dancers in ruffled dresses on a café stage",
+      "credit": "Joaquín Sorolla · Public domain · Wikimedia Commons"
+    },
+    "media/alhambra.webp": {
+      "name": "alhambra.webp",
+      "alt": "The Alhambra’s walls and towers on a wooded hill above Granada",
+      "credit": "Jebulon · CC0 · Wikimedia Commons"
+    }
+  }
+}

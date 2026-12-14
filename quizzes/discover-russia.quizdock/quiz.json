@@ -1,0 +1,557 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover Russia",
+    "slug": "discover-russia",
+    "description": "Sample quiz — geography, history and culture of Russia.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "russia"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about the world’s largest country — from the Baltic to the Pacific."
+      },
+      "background": {
+        "image": "media/peterhof.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of Russia?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Moscow, on the Moskva River, is the largest city in Russia."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saint Petersburg",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Moscow",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Novosibirsk",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Kazan",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Russia is the largest country in the world by area.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "It covers about 17 million km², spanning Eastern Europe and northern Asia."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "In which year did Peter the Great found Saint Petersburg? Closest answer wins.",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 1703,
+        "numericTolerance": 5
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/saint-petersburg.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Peter the Great founded the city on the Neva in 1703."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these is Saint Basil’s Cathedral?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Saint Basil’s, on Moscow’s Red Square, was built between 1555 and 1561."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/sagrada-familia.webp",
+          "alt": "A façade covered in carved stone, below tall pierced spires",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/cologne-cathedral.webp",
+          "alt": "A dark Gothic spire soaring above a stone nave",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/saint-basils.webp",
+          "alt": "A church crowned with colourful onion domes, lit at night",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "media": "media/milan-cathedral.webp",
+          "alt": "A white marble Gothic façade bristling with pinnacles",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these writers were Russian?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Charles Dickens was English; Pushkin is often called the founder of modern Russian literature."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Leo Tolstoy",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Fyodor Dostoevsky",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Charles Dickens",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Alexander Pushkin",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "What is the name of the world’s deepest lake, in Siberia?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/baikal.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Lake Baikal is also the world’s oldest lake, more than 20 million years old."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Baikal",
+        "Lake Baikal"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "mediaText",
+      "zones": {
+        "columns": [
+          {},
+          {
+            "title": "Matryoshka",
+            "text": "Matryoshka dolls nest one inside another — the first set was made in the 1890s."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#b91c1c",
+            "#422006"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/matryoshka.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Into which sea does the Volga, Europe’s longest river, flow?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Volga runs about 3,500 km before reaching the Caspian Sea."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Black Sea",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Baltic Sea",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "White Sea",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Caspian Sea",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these Russian cities from west to east.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Novosibirsk",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Saint Petersburg",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Vladivostok",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Moscow",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which composer wrote the ballet Swan Lake?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "He also wrote *The Nutcracker*.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Tchaikovsky’s Swan Lake premiered at the Bolshoi Theatre in Moscow in 1877."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Tchaikovsky",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Rachmaninoff",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Stravinsky",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Prokofiev",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Siberia lies west of the Ural Mountains.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Urals divide European Russia from Siberia, which lies to the east."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which Russian experience would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "The Trans-Siberian Railway",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "A ballet in Saint Petersburg",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Lake Baikal",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "The volcanoes of Kamchatka",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "twoColumns",
+      "zones": {
+        "columns": [
+          {
+            "title": "Lake Baikal",
+            "text": "The deepest lake on Earth, more than 1,600 m deep — and the oldest."
+          },
+          {
+            "title": "Trans-Siberian Railway",
+            "text": "About 9,300 km from Moscow to Vladivostok, the longest railway line in the world."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#b91c1c",
+            "#422006"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/peterhof.webp": {
+      "name": "peterhof.webp",
+      "alt": "The Grand Cascade of Peterhof, golden statues and fountains before a palace",
+      "credit": "Vasilii Martynov · CC0 · Wikimedia Commons"
+    },
+    "media/saint-petersburg.webp": {
+      "name": "saint-petersburg.webp",
+      "alt": "The spire of the Peter and Paul Fortress across the Neva at sunset",
+      "credit": "l0da_ralta · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/sagrada-familia.webp": {
+      "name": "sagrada-familia.webp",
+      "alt": "A façade covered in carved stone, below tall pierced spires",
+      "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
+    },
+    "media/cologne-cathedral.webp": {
+      "name": "cologne-cathedral.webp",
+      "alt": "A dark Gothic spire soaring above a stone nave",
+      "credit": "Acediscovery · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/saint-basils.webp": {
+      "name": "saint-basils.webp",
+      "alt": "A church crowned with colourful onion domes, lit at night",
+      "credit": "Diego Delso · Public domain · Wikimedia Commons"
+    },
+    "media/milan-cathedral.webp": {
+      "name": "milan-cathedral.webp",
+      "alt": "A white marble Gothic façade bristling with pinnacles",
+      "credit": "l0da_ralta · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/baikal.webp": {
+      "name": "baikal.webp",
+      "alt": "A rocky cape on Olkhon Island above the clear blue water of Lake Baikal",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/matryoshka.webp": {
+      "name": "matryoshka.webp",
+      "alt": "Rows of painted matryoshka dolls with red headscarves",
+      "credit": "Marcos Leal · CC BY 2.0 · Wikimedia Commons"
+    }
+  }
+}

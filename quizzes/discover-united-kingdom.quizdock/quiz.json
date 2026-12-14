@@ -1,0 +1,569 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover the United Kingdom",
+    "slug": "discover-united-kingdom",
+    "description": "Sample quiz — geography, history and culture of the United Kingdom.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "united-kingdom"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about *Britain* — from Big Ben to the Scottish Highlands."
+      },
+      "background": {
+        "image": "media/westminster-dusk.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of Scotland?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/edinburgh-castle.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Edinburgh, crowned by its castle, is the capital of Scotland and seat of the Scottish Parliament."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Glasgow",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Edinburgh",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Aberdeen",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Inverness",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Giant’s Causeway is in Scotland.",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/giants-causeway.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Its basalt columns line the coast of County Antrim, in Northern Ireland."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "How tall is Ben Nevis, the highest mountain in the UK, in metres? Closest answer wins.",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 1345,
+        "numericTolerance": 20
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/ben-nevis.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Ben Nevis, in the Scottish Highlands, rises to 1,345 m."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these is Stonehenge?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Stonehenge, on Salisbury Plain in England, was begun around 3000 BC."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/carnac.webp",
+          "alt": "Rows of rough standing stones in a heath",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/moai.webp",
+          "alt": "A row of giant stone heads on a platform",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/poulnabrone.webp",
+          "alt": "A stone table tomb with a flat capstone on rocky ground",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "media": "media/stonehenge.webp",
+          "alt": "A circle of huge standing stones topped by lintels on a grassy plain",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these are traditional British dishes?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/fish-and-chips.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Paella comes from Valencia, in Spain."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Fish and chips",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Shepherd’s pie",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Paella",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Full English breakfast",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Which famous playwright was born in Stratford-upon-Avon?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "William Shakespeare was born there in 1564."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Shakespeare",
+        "William Shakespeare"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "mediaText",
+      "zones": {
+        "columns": [
+          {},
+          {
+            "title": "Time for tea",
+            "text": "A *cream tea* — scones with clotted cream and jam — is a classic of Devon and Cornwall."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e3a8a",
+            "#172554"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/cream-tea.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the longest river in the United Kingdom?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "It rises in Wales and flows into the Bristol Channel.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Severn, about 350 km long, rises in Wales and flows into the Bristol Channel."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Thames",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Trent",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Severn",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Tay",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these monarchs by the start of their reign, earliest first.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Queen Victoria",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "William the Conqueror",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Elizabeth I",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Henry VIII",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which of these cities is the capital of Wales?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Cardiff has been the capital of Wales since 1955."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Cardiff",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Swansea",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Bristol",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Belfast",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "struck": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "The Channel Tunnel, linking England and France, opened in 1994.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "It runs under the sea from Folkestone, in Kent, to Coquelles, near Calais."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which British experience would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "Afternoon tea",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "A West End show",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Hiking in the Highlands",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Visiting Stonehenge",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "Keep calm and carry on.",
+        "source": "British government poster, 1939"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e3a8a",
+            "#172554"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/westminster-dusk.webp": {
+      "name": "westminster-dusk.webp",
+      "alt": "The Palace of Westminster and Big Ben lit up beside the Thames at dusk",
+      "credit": "Grizzlyil · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/edinburgh-castle.webp": {
+      "name": "edinburgh-castle.webp",
+      "alt": "Edinburgh Castle on its volcanic rock under a blue sky",
+      "credit": "Jdforrester · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/giants-causeway.webp": {
+      "name": "giants-causeway.webp",
+      "alt": "Hexagonal basalt columns on a rocky shore by the sea",
+      "credit": "Yujin · CC0 · Wikimedia Commons"
+    },
+    "media/ben-nevis.webp": {
+      "name": "ben-nevis.webp",
+      "alt": "A broad grey mountain rising above green hills",
+      "credit": "Thincat · Public domain · Wikimedia Commons"
+    },
+    "media/carnac.webp": {
+      "name": "carnac.webp",
+      "alt": "Rows of rough standing stones in a heath",
+      "credit": "Andy Hay · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/moai.webp": {
+      "name": "moai.webp",
+      "alt": "A row of giant stone heads on a platform",
+      "credit": "Arian Zwegers · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/stonehenge.webp": {
+      "name": "stonehenge.webp",
+      "alt": "A circle of huge standing stones topped by lintels on a grassy plain",
+      "credit": "garethwiscombe · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/poulnabrone.webp": {
+      "name": "poulnabrone.webp",
+      "alt": "A stone table tomb with a flat capstone on rocky ground",
+      "credit": "P. Hughes · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/fish-and-chips.webp": {
+      "name": "fish-and-chips.webp",
+      "alt": "A piece of battered fried fish on a tray of chips",
+      "credit": "Gvjekoslav · CC0 · Wikimedia Commons"
+    },
+    "media/cream-tea.webp": {
+      "name": "cream-tea.webp",
+      "alt": "Scones with a pot of clotted cream and a pot of jam next to a cup of tea",
+      "credit": "Andy Li · CC0 · Wikimedia Commons"
+    }
+  }
+}

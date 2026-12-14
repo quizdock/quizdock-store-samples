@@ -1,0 +1,566 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover Poland",
+    "slug": "discover-poland",
+    "description": "Sample quiz — geography, history and culture of Poland.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "poland"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about *Polska* — from the Baltic coast to the Tatra Mountains."
+      },
+      "background": {
+        "image": "media/krakow-square.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of Poland?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/warsaw.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Warsaw, on the Vistula, is also Poland’s largest city."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Kraków",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Gdańsk",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Warsaw",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Wrocław",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Poland has a coastline on the Baltic Sea.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Gdańsk and Gdynia are Poland’s main Baltic ports."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "How many provinces (voivodeships) does Poland have?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard",
+        "numericValue": 16,
+        "numericTolerance": 0
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Poland has been divided into 16 voivodeships since 1999."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these is the European bison, the żubr?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The European bison, Europe’s heaviest land animal, was returned to the wild in Białowieża Forest in the 1950s."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/moose.webp",
+          "alt": "A large deer with wide flat antlers, lying in the grass",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/bison.webp",
+          "alt": "Dark brown, heavy-shouldered wild cattle at the edge of a forest",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "media": "media/highland-cattle.webp",
+          "alt": "Shaggy ginger cattle with long horns on a moor",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "media": "media/yak.webp",
+          "alt": "A long-haired black and white ox on a grassy plain",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these famous people were born in what is now Poland?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Mozart was born in Salzburg, in today’s Austria."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Frédéric Chopin",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Marie Curie",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Wolfgang Amadeus Mozart",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Nicolaus Copernicus",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Which Polish city is home to Wawel Castle?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/wawel.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Wawel Castle, above the Vistula, was the seat of Polish kings for centuries."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Kraków",
+        "Krakow",
+        "Cracow"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "textMedia",
+      "zones": {
+        "columns": [
+          {
+            "title": "Pierogi",
+            "text": "Pierogi are filled dumplings — with potato and cheese, cabbage, meat or fruit."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#991b1b",
+            "#450a0a"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/pierogi.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which river flows through both Kraków and Warsaw?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "It is Poland’s longest river.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Vistula, about 1,050 km long, is Poland’s longest river."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Oder",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Vistula",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Warta",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Bug",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these Polish cities from north to south.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Wrocław",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Gdańsk",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Kraków",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Warsaw",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Marie Curie won two Nobel Prizes. In which fields?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/marie-curie.webp"
+        },
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "She won the Physics prize in 1903 and the Chemistry prize in 1911."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Physics and Chemistry",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Chemistry and Medicine",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Physics and Peace",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Medicine and Literature",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "struck": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Poland’s currency is the euro.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Poland’s currency is the złoty."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which Polish experience would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "Kraków’s Old Town",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Hiking in the Tatras",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Baltic beaches",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Białowieża Forest",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTwoColumns",
+      "zones": {
+        "title": "Polish Nobel laureates",
+        "columns": [
+          {
+            "text": "**Marie Skłodowska-Curie** — Physics in 1903, Chemistry in 1911."
+          },
+          {
+            "text": "**Henryk Sienkiewicz** — Literature in 1905, for his epic novels."
+          }
+        ]
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#991b1b",
+            "#450a0a"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/krakow-square.webp": {
+      "name": "krakow-square.webp",
+      "alt": "Kraków’s Main Market Square lit up at dusk",
+      "credit": "Jorge Láscar from Australia · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/warsaw.webp": {
+      "name": "warsaw.webp",
+      "alt": "Colourful merchant houses around the Old Town Market Square in Warsaw",
+      "credit": "Igor123121 · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/moose.webp": {
+      "name": "moose.webp",
+      "alt": "A large deer with wide flat antlers, lying in the grass",
+      "credit": "Ryan Hagerty · Public domain · Wikimedia Commons"
+    },
+    "media/bison.webp": {
+      "name": "bison.webp",
+      "alt": "Dark brown, heavy-shouldered wild cattle at the edge of a forest",
+      "credit": "Frank Vassen · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/highland-cattle.webp": {
+      "name": "highland-cattle.webp",
+      "alt": "Shaggy ginger cattle with long horns on a moor",
+      "credit": "Miquel Rosselló Calafell · CC0 · Wikimedia Commons"
+    },
+    "media/yak.webp": {
+      "name": "yak.webp",
+      "alt": "A long-haired black and white ox on a grassy plain",
+      "credit": "Bernard Gagnon · CC0 · Wikimedia Commons"
+    },
+    "media/wawel.webp": {
+      "name": "wawel.webp",
+      "alt": "Wawel Castle and Cathedral, with red roofs and green domes",
+      "credit": "FotoCavallo · CC BY 3.0 · Wikimedia Commons"
+    },
+    "media/pierogi.webp": {
+      "name": "pierogi.webp",
+      "alt": "A plate of pierogi dumplings sprinkled with herbs",
+      "credit": "Alper Çuğun from Berlin, Germany · CC BY 2.0 · Wikimedia Commons"
+    },
+    "media/marie-curie.webp": {
+      "name": "marie-curie.webp",
+      "alt": "Marie Curie seated beside a laboratory bench, around 1900",
+      "credit": "Unknown author · Public domain · Wikimedia Commons"
+    }
+  }
+}

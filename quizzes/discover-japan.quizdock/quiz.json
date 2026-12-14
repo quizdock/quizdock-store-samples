@@ -1,0 +1,571 @@
+{
+  "format": "quizdock/quiz",
+  "version": 11,
+  "quiz": {
+    "title": "Discover Japan",
+    "slug": "discover-japan",
+    "description": "Sample quiz — geography, history and culture of Japan.",
+    "language": "en",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "geography",
+      "history",
+      "culture",
+      "japan"
+    ],
+    "revision": 8,
+    "feedbackEnabled": true,
+    "cover": null
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Quick questions about *Nippon* — from Hokkaido’s snow to Okinawa’s beaches."
+      },
+      "background": {
+        "image": "media/mount-fuji.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the capital of Japan?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/tokyo.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Tokyo, formerly called Edo, became the capital in 1868."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Osaka",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Kyoto",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Tokyo",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Nagoya",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Japan is made up of more than 6,000 islands.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Honshu, Hokkaido, Kyushu and Shikoku are the four largest of them."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "How high is Mount Fuji, in metres? Closest answer wins.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 3776,
+        "numericTolerance": 50
+      },
+      "elements": [
+        {
+          "kind": "hint",
+          "offsetS": 15,
+          "data": {
+            "text": "It is a little under 3,800 m high.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Mount Fuji, an active volcano, rises to 3,776 m; it last erupted in 1707."
+          }
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Which of these temples is Kyoto’s Golden Pavilion?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The upper floors of Kinkaku-ji are covered in gold leaf."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/wat-arun.webp",
+          "alt": "A tall pointed temple tower on the bank of a wide river",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/kinkakuji.webp",
+          "alt": "A gold-covered pavilion with dark roofs, reflected in a pond",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "media": "media/borobudur.webp",
+          "alt": "Bell-shaped stone stupas on a temple terrace at sunrise",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "media": "media/taj-mahal.webp",
+          "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Which of these are Japanese dishes?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/sushi.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Kimchi, spicy fermented cabbage, comes from Korea."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Sushi",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Tempura",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Kimchi",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Okonomiyaki",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "What is Japan’s high-speed “bullet train” called?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/shinkansen.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 10,
+          "data": {
+            "text": "The name means “new trunk line”.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The first line, between Tokyo and Osaka, opened in 1964."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Shinkansen"
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTextMedia",
+      "zones": {
+        "title": "Cherry blossom time",
+        "text": "Every spring, friends gather under the *sakura* for *hanami* — flower-viewing picnics."
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#9d174d",
+            "#3b0764"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/cherry-blossoms.webp"
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "What is the longest river in Japan?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 13,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "The Shinano runs 367 km through Nagano and Niigata prefectures."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Tone",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Ishikari",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Kiso",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Shinano",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Order these periods of Japanese history, oldest first.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Edo",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Heian",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        },
+        {
+          "text": "Kamakura",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        },
+        {
+          "text": "Nara",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Which city was Japan’s imperial capital for more than a thousand years?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/kyoto.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Then called Heian-kyō, Kyoto was the emperors’ seat from 794 to 1868."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Kyoto",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Nara",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Kamakura",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Osaka",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Japanese is written with a single script.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Japanese mixes kanji with two syllabaries, hiragana and katakana."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "True",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "False",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Which Japanese experience would you pick?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "Soaking in an onsen",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Climbing Mount Fuji",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Cherry-blossom picnic",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Temples of Kyoto",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "Fall seven times, stand up eight.",
+        "source": "Japanese proverb"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#9d174d",
+            "#3b0764"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/mount-fuji.webp": {
+      "name": "mount-fuji.webp",
+      "alt": "Snow-capped Mount Fuji above Lake Kawaguchi",
+      "credit": "Marion & Christoph Aistleitner · CC0 · Wikimedia Commons"
+    },
+    "media/tokyo.webp": {
+      "name": "tokyo.webp",
+      "alt": "Tokyo’s towers at sunset, with the red Tokyo Tower in the middle",
+      "credit": "David Kernan · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/wat-arun.webp": {
+      "name": "wat-arun.webp",
+      "alt": "A tall pointed temple tower on the bank of a wide river",
+      "credit": "Supanut Arunoprayote · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/kinkakuji.webp": {
+      "name": "kinkakuji.webp",
+      "alt": "A gold-covered pavilion with dark roofs, reflected in a pond",
+      "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/borobudur.webp": {
+      "name": "borobudur.webp",
+      "alt": "Bell-shaped stone stupas on a temple terrace at sunrise",
+      "credit": "Philip Nalangan · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/taj-mahal.webp": {
+      "name": "taj-mahal.webp",
+      "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+      "credit": "David Castor · Public domain · Wikimedia Commons"
+    },
+    "media/sushi.webp": {
+      "name": "sushi.webp",
+      "alt": "A wooden board of assorted sushi with tuna, salmon and egg",
+      "credit": "Nesnad · CC BY 2.5 · Wikimedia Commons"
+    },
+    "media/shinkansen.webp": {
+      "name": "shinkansen.webp",
+      "alt": "A long white high-speed train on a viaduct",
+      "credit": "Marek Ślusarczyk (Tupungato) · CC BY 3.0 · Wikimedia Commons"
+    },
+    "media/cherry-blossoms.webp": {
+      "name": "cherry-blossoms.webp",
+      "alt": "A cherry tree in full bloom beside a moat and a white bridge",
+      "credit": "Spiegel · CC BY 4.0 · Wikimedia Commons"
+    },
+    "media/kyoto.webp": {
+      "name": "kyoto.webp",
+      "alt": "The red gate of Kiyomizu-dera temple in Kyoto",
+      "credit": "RomanKetchup · CC BY 2.0 · Wikimedia Commons"
+    }
+  }
+}

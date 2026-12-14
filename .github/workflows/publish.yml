@@ -1,5 +1,4 @@
-# Publishes the quizzes and themes of this repository for the QuizDock community store.
-# Nothing to change here: upload unzipped exports into quizzes/ or themes/, this does the rest.
+# Publishes the sample quizzes for the QuizDock community store.
 name: Publish
 
 on:
@@ -20,4 +19,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: quizdock/quizdock-store/publish-action@main
+      - uses: quizdock/quizdock-store/publish-action@feat/published-schemas
