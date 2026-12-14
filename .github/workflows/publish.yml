@@ -19,4 +19,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: quizdock/quizdock-store/publish-action@feat/published-schemas
+      - uses: quizdock/quizdock-store/publish-action@main
