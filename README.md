@@ -2,6 +2,14 @@
 
 The twelve sample quizzes that ship with [QuizDock](https://github.com/quizdock/quizdock), published as a collection of the QuizDock community store.
 
-This repository is a generated copy. The quizzes live in QuizDock's repository, under [`apps/backend/samples`](https://github.com/quizdock/quizdock/tree/main/apps/backend/samples): propose changes there.
+## Publish your own quizzes and themes
 
-To publish your own quizzes, start from the [collection template](https://github.com/quizdock/quizdock-store-collection) and follow [the guide](https://github.com/quizdock/quizdock-store/blob/main/CONTRIBUTING.md).
+This repository shows what a collection looks like. To create yours:
+
+1. Open the [collection template](https://github.com/quizdock/quizdock-store-collection) and choose **Use this template**.
+2. Put your quizzes in `quizzes/` and your themes in `themes/`, as exported from QuizDock.
+3. Follow [the guide](https://github.com/quizdock/quizdock-store/blob/main/CONTRIBUTING.md) to register your collection.
+
+## About this repository
+
+It is a generated copy. The quizzes live in QuizDock's repository, under [`apps/backend/samples`](https://github.com/quizdock/quizdock/tree/main/apps/backend/samples): propose changes there.
