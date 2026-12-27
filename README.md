@@ -1,6 +1,6 @@
 # QuizDock sample quizzes
 
-The twelve sample quizzes that ship with [QuizDock](https://github.com/quizdock/quizdock), published as a collection of the QuizDock community store.
+The sample quizzes that ship with [QuizDock](https://github.com/quizdock/quizdock), published as a collection of the QuizDock community store.
 
 ## Publish your own quizzes and themes
 
