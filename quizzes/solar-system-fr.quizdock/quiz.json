@@ -1,0 +1,638 @@
+{
+  "format": "quizdock/quiz",
+  "version": 12,
+  "quiz": {
+    "title": "Le système solaire",
+    "slug": "solar-system-fr",
+    "description": "Quiz d’exemple — les planètes, les lunes et l’exploration de l’espace.",
+    "language": "fr",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "astronomy"
+    ],
+    "domain": "science",
+    "audience": "everyone",
+    "difficulty": "medium",
+    "revision": 3,
+    "feedbackEnabled": true,
+    "cover": "media/saturn-eclipse.webp"
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Huit planètes, une étoile et des centaines de lunes. *Trois, deux, un…*"
+      },
+      "background": {
+        "image": "media/saturn-eclipse.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Voici la plus grande planète du système solaire. Laquelle est-ce ?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/jupiter.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Jupiter est si grande que plus de 1 300 Terres tiendraient à l’intérieur."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saturne",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Jupiter",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Neptune",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Mars",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Vénus est plus chaude que Mercure, alors qu’elle est plus loin du Soleil.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Son épaisse atmosphère retient la chaleur : environ 465 °C au sol, de jour comme de nuit."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Vrai",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Faux",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Rangez ces planètes en partant du Soleil.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Terre",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        },
+        {
+          "text": "Uranus",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Mercure",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Jupiter",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Laquelle de ces planètes est Mars ?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Mars doit sa couleur à l’oxyde de fer : de la rouille."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/mercury.webp",
+          "alt": "Un globe gris-brun couvert de cratères",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/neptune.webp",
+          "alt": "Un globe bleu profond, avec une tache sombre et de fins nuages blancs",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/mars.webp",
+          "alt": "Un globe ocre, traversé par un long canyon",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "media": "media/uranus.webp",
+          "alt": "Un globe bleu pâle, tout lisse",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "À combien de kilomètres de la Terre se trouve la Lune, en moyenne ?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 384400,
+        "numericTolerance": 20000
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/earthrise.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 15,
+          "data": {
+            "text": "Il faudrait environ trente Terres côte à côte pour combler l’écart. La Terre fait 12 742 km de large.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "384 400 km : les astronautes d’Apollo mettaient trois jours pour y aller."
+          }
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Associez chaque lune à sa planète.",
+      "config": {
+        "timeLimitS": 40,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Titan, la plus grande lune de Saturne, dépasse la planète Mercure en taille."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Titan",
+          "fields": {
+            "match": "Saturne"
+          },
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Europe",
+          "fields": {
+            "match": "Jupiter"
+          },
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Phobos",
+          "fields": {
+            "match": "Mars"
+          },
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Triton",
+          "fields": {
+            "match": "Neptune"
+          },
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTextMedia",
+      "zones": {
+        "title": "Des empreintes qui durent",
+        "text": "Ni vent ni pluie sur la Lune : les empreintes des astronautes de *1969* y sont encore."
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/bootprint.webp"
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Lesquelles de ces planètes ont des anneaux ?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/saturn.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Les quatre planètes géantes ont des anneaux. Ceux de Saturne sont simplement les plus brillants."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saturne",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Vénus",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Uranus",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Neptune",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Comment s’appelle le robot de la NASA qui s’est posé sur Mars en février 2021 ?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/perseverance.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 12,
+          "data": {
+            "text": "Son nom est la qualité de ceux qui n’abandonnent jamais.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Perseverance est arrivé avec un petit hélicoptère, Ingenuity, le premier à voler sur une autre planète."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Persévérance",
+        "Perseverance",
+        "Percy"
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Quelle planète tourne couchée sur le côté ?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 12,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Son axe est incliné d’environ 98°, peut-être à cause d’une énorme collision."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saturne",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Mars",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Neptune",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Uranus",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Pluton est toujours officiellement une planète.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Depuis 2006, les astronomes la classent parmi les planètes naines."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Vrai",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Faux",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Quel âge a le système solaire ?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/sun.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "4,6 milliards d’années, d’après les plus vieilles météorites. L’Univers est trois fois plus vieux."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "46 millions d’années",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "460 millions d’années",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "4,6 milliards d’années",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "13,8 milliards d’années",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Votre fusée est prête. Où allez-vous ?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "Marcher sur la Lune",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Vivre sur Mars",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Voir les anneaux de Saturne",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Je reste sur Terre",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "C’est un petit pas pour un homme, mais un bond de géant pour l’humanité.",
+        "source": "Neil Armstrong, sur la Lune, juillet 1969"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/saturn-eclipse.webp": {
+      "name": "saturn-eclipse.webp",
+      "alt": "Saturne et ses anneaux, éclairés par-derrière par le Soleil",
+      "credit": "NASA / JPL-Caltech / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/jupiter.webp": {
+      "name": "jupiter.webp",
+      "alt": "Une planète géante aux bandes brunes et blanches, avec une grande tache rouge",
+      "credit": "NASA, ESA, and A. Simon (Goddard Space Flight Center) · Public domain · Wikimedia Commons"
+    },
+    "media/mercury.webp": {
+      "name": "mercury.webp",
+      "alt": "Un globe gris-brun couvert de cratères",
+      "credit": "NASA / Johns Hopkins University Applied Physics Laboratory · Public domain · Wikimedia Commons"
+    },
+    "media/neptune.webp": {
+      "name": "neptune.webp",
+      "alt": "Un globe bleu profond, avec une tache sombre et de fins nuages blancs",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+    },
+    "media/mars.webp": {
+      "name": "mars.webp",
+      "alt": "Un globe ocre, traversé par un long canyon",
+      "credit": "NASA / USGS · Public domain · Wikimedia Commons"
+    },
+    "media/uranus.webp": {
+      "name": "uranus.webp",
+      "alt": "Un globe bleu pâle, tout lisse",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/earthrise.webp": {
+      "name": "earthrise.webp",
+      "alt": "La Terre se levant au-dessus de l’horizon gris de la Lune",
+      "credit": "NASA / Bill Anders · Public domain · Wikimedia Commons"
+    },
+    "media/bootprint.webp": {
+      "name": "bootprint.webp",
+      "alt": "L’empreinte d’une botte dans la poussière grise de la Lune",
+      "credit": "NASA / Buzz Aldrin · Public domain · Wikimedia Commons"
+    },
+    "media/saturn.webp": {
+      "name": "saturn.webp",
+      "alt": "Saturne et ses larges anneaux, vus d’en haut",
+      "credit": "NASA / JPL / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/perseverance.webp": {
+      "name": "perseverance.webp",
+      "alt": "Un robot à roues sur une plaine poussiéreuse, un petit hélicoptère devant lui",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/sun.webp": {
+      "name": "sun.webp",
+      "alt": "Le Soleil en fausses couleurs, sa surface parsemée de taches brillantes",
+      "credit": "NASA/SDO (AIA) · Public domain · Wikimedia Commons"
+    }
+  }
+}

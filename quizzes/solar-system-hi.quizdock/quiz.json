@@ -1,0 +1,638 @@
+{
+  "format": "quizdock/quiz",
+  "version": 12,
+  "quiz": {
+    "title": "सौर मंडल",
+    "slug": "solar-system-hi",
+    "description": "नमूना क्विज़ — ग्रह, उपग्रह और अंतरिक्ष की खोज।",
+    "language": "hi",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "astronomy"
+    ],
+    "domain": "science",
+    "audience": "everyone",
+    "difficulty": "medium",
+    "revision": 3,
+    "feedbackEnabled": true,
+    "cover": "media/saturn-eclipse.webp"
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "आठ ग्रह, एक तारा और सैकड़ों उपग्रह। *तीन, दो, एक…*"
+      },
+      "background": {
+        "image": "media/saturn-eclipse.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "यह सौर मंडल का सबसे बड़ा ग्रह है। यह कौन-सा ग्रह है?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/jupiter.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "बृहस्पति इतना बड़ा है कि उसमें 1,300 से ज़्यादा पृथ्वियाँ समा सकती हैं।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "शनि",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "बृहस्पति",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "नेपच्यून",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "मंगल",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "शुक्र सूर्य से ज़्यादा दूर है, फिर भी बुध से ज़्यादा गर्म है।",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "इसका घना वायुमंडल गर्मी को रोक लेता है: सतह पर दिन-रात लगभग 465 °C रहता है।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "सही",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "गलत",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "इन ग्रहों को सूर्य से शुरू करके क्रम में लगाएँ।",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "पृथ्वी",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        },
+        {
+          "text": "यूरेनस",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "बुध",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "बृहस्पति",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "इनमें से मंगल ग्रह कौन-सा है?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "मंगल का रंग आयरन ऑक्साइड, यानी ज़ंग, की वजह से है।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/mercury.webp",
+          "alt": "गड्ढों से भरा धूसर-भूरा गोला",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/neptune.webp",
+          "alt": "गहरा नीला गोला, जिस पर एक काला धब्बा और पतले सफ़ेद बादल हैं",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/mars.webp",
+          "alt": "गेरुए रंग का गोला, जिसे एक लंबी घाटी काटती है",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "media": "media/uranus.webp",
+          "alt": "हल्का नीला, चिकना गोला",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "चंद्रमा पृथ्वी से औसतन कितने किलोमीटर दूर है?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 384400,
+        "numericTolerance": 20000
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/earthrise.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 15,
+          "data": {
+            "text": "इस दूरी को भरने के लिए एक कतार में लगभग तीस पृथ्वियाँ चाहिए। पृथ्वी 12,742 किमी चौड़ी है।",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "3,84,400 किमी: अपोलो के अंतरिक्ष यात्रियों को वहाँ पहुँचने में तीन दिन लगते थे।"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "हर उपग्रह को उसके ग्रह से मिलाएँ।",
+      "config": {
+        "timeLimitS": 40,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "शनि का सबसे बड़ा उपग्रह टाइटन, बुध ग्रह से भी बड़ा है।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "टाइटन",
+          "fields": {
+            "match": "शनि"
+          },
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "यूरोपा",
+          "fields": {
+            "match": "बृहस्पति"
+          },
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "फोबोस",
+          "fields": {
+            "match": "मंगल"
+          },
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "ट्राइटन",
+          "fields": {
+            "match": "नेपच्यून"
+          },
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTextMedia",
+      "zones": {
+        "title": "टिके रहने वाले पदचिह्न",
+        "text": "चंद्रमा पर न हवा है, न बारिश: *1969* के अंतरिक्ष यात्रियों के पदचिह्न आज भी वहीं हैं।"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/bootprint.webp"
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "इनमें से किन ग्रहों के वलय हैं?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/saturn.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "चारों विशाल ग्रहों के वलय हैं। शनि के वलय बस सबसे चमकीले हैं।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "शनि",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "शुक्र",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "यूरेनस",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "नेपच्यून",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "फ़रवरी 2021 में मंगल पर उतरे नासा के रोवर का नाम क्या है?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/perseverance.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 12,
+          "data": {
+            "text": "इसका नाम उन लोगों का गुण है जो कभी हार नहीं मानते।",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "पर्सिवियरेंस अपने साथ इंजेन्यूटी नाम का छोटा हेलीकॉप्टर ले गया, जो किसी दूसरे ग्रह पर उड़ने वाला पहला हेलीकॉप्टर था।"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "पर्सिवियरेंस",
+        "Perseverance",
+        "Percy"
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "कौन-सा ग्रह करवट लेटकर घूमता है?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 12,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "इसकी धुरी लगभग 98° झुकी है, शायद किसी बड़ी टक्कर की वजह से।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "शनि",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "मंगल",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "नेपच्यून",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "यूरेनस",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "प्लूटो आज भी आधिकारिक रूप से एक ग्रह है।",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "2006 से खगोलविद इसे बौना ग्रह मानते हैं।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "सही",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "गलत",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "सौर मंडल की उम्र कितनी है?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/sun.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "सबसे पुराने उल्कापिंडों के अनुसार 4.6 अरब वर्ष। ब्रह्मांड की उम्र इसकी तीन गुनी है।"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "4.6 करोड़ वर्ष",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "46 करोड़ वर्ष",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "4.6 अरब वर्ष",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "13.8 अरब वर्ष",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "आपका रॉकेट तैयार है। आप कहाँ जा रहे हैं?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "चंद्रमा पर टहलने",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "मंगल पर रहने",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "शनि के वलय देखने",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "कहीं नहीं, पृथ्वी ही ठीक है",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "यह इंसान का एक छोटा-सा कदम है, पर मानवता की एक विशाल छलाँग।",
+        "source": "नील आर्मस्ट्रांग, चंद्रमा पर, जुलाई 1969"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/saturn-eclipse.webp": {
+      "name": "saturn-eclipse.webp",
+      "alt": "पीछे से सूर्य की रोशनी में चमकता शनि और उसके वलय",
+      "credit": "NASA / JPL-Caltech / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/jupiter.webp": {
+      "name": "jupiter.webp",
+      "alt": "भूरी और सफ़ेद पट्टियों वाला विशाल ग्रह, जिस पर एक बड़ा लाल धब्बा है",
+      "credit": "NASA, ESA, and A. Simon (Goddard Space Flight Center) · Public domain · Wikimedia Commons"
+    },
+    "media/mercury.webp": {
+      "name": "mercury.webp",
+      "alt": "गड्ढों से भरा धूसर-भूरा गोला",
+      "credit": "NASA / Johns Hopkins University Applied Physics Laboratory · Public domain · Wikimedia Commons"
+    },
+    "media/neptune.webp": {
+      "name": "neptune.webp",
+      "alt": "गहरा नीला गोला, जिस पर एक काला धब्बा और पतले सफ़ेद बादल हैं",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+    },
+    "media/mars.webp": {
+      "name": "mars.webp",
+      "alt": "गेरुए रंग का गोला, जिसे एक लंबी घाटी काटती है",
+      "credit": "NASA / USGS · Public domain · Wikimedia Commons"
+    },
+    "media/uranus.webp": {
+      "name": "uranus.webp",
+      "alt": "हल्का नीला, चिकना गोला",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/earthrise.webp": {
+      "name": "earthrise.webp",
+      "alt": "चंद्रमा के धूसर क्षितिज के ऊपर उगती पृथ्वी",
+      "credit": "NASA / Bill Anders · Public domain · Wikimedia Commons"
+    },
+    "media/bootprint.webp": {
+      "name": "bootprint.webp",
+      "alt": "चंद्रमा की धूसर धूल में जूते का निशान",
+      "credit": "NASA / Buzz Aldrin · Public domain · Wikimedia Commons"
+    },
+    "media/saturn.webp": {
+      "name": "saturn.webp",
+      "alt": "ऊपर से दिखता शनि और उसके चौड़े वलय",
+      "credit": "NASA / JPL / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/perseverance.webp": {
+      "name": "perseverance.webp",
+      "alt": "धूल भरे मैदान में पहियों वाला रोवर, सामने एक छोटा हेलीकॉप्टर",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/sun.webp": {
+      "name": "sun.webp",
+      "alt": "कृत्रिम रंगों में सूर्य, सतह पर जगह-जगह चमकीले धब्बे",
+      "credit": "NASA/SDO (AIA) · Public domain · Wikimedia Commons"
+    }
+  }
+}

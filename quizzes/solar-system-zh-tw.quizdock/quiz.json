@@ -1,0 +1,638 @@
+{
+  "format": "quizdock/quiz",
+  "version": 12,
+  "quiz": {
+    "title": "太陽系",
+    "slug": "solar-system-zh-tw",
+    "description": "範例測驗：行星、衛星與太空探索。",
+    "language": "zh-TW",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "astronomy"
+    ],
+    "domain": "science",
+    "audience": "everyone",
+    "difficulty": "medium",
+    "revision": 3,
+    "feedbackEnabled": true,
+    "cover": "media/saturn-eclipse.webp"
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "八顆行星、一顆恆星和數百顆衛星。*三、二、一……*"
+      },
+      "background": {
+        "image": "media/saturn-eclipse.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "這是太陽系中最大的行星。它是哪一顆？",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/jupiter.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "木星非常大，裡面裝得下 1,300 多個地球。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "土星",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "木星",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "海王星",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "火星",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "金星離太陽比水星更遠，卻比水星更熱。",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "厚厚的大氣層鎖住了熱量：地表日夜都約為 465 °C。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "正確",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "錯誤",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "請從太陽開始，由近到遠排列這些行星。",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "地球",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        },
+        {
+          "text": "天王星",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "水星",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "木星",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "哪一顆是火星？",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "火星的顏色來自氧化鐵，也就是鐵鏽。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/mercury.webp",
+          "alt": "布滿隕石坑的灰褐色球體",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/neptune.webp",
+          "alt": "深藍色球體，上面有一塊暗斑和幾縷白雲",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/mars.webp",
+          "alt": "一條長長的峽谷橫貫其上的赭色球體",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "media": "media/uranus.webp",
+          "alt": "光滑的淡藍色球體",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "月球與地球的平均距離是多少公里？",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 384400,
+        "numericTolerance": 20000
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/earthrise.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 15,
+          "data": {
+            "text": "大約要三十個地球排成一列，才能填滿這段距離。地球的直徑是 12,742 公里。",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "384,400 公里：阿波羅號的太空人要飛三天才能抵達。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "請將每顆衛星與它的行星配對。",
+      "config": {
+        "timeLimitS": 40,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "泰坦（土衛六）是土星最大的衛星，比水星還大。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "泰坦",
+          "fields": {
+            "match": "土星"
+          },
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "歐羅巴",
+          "fields": {
+            "match": "木星"
+          },
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "福波斯",
+          "fields": {
+            "match": "火星"
+          },
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "崔頓",
+          "fields": {
+            "match": "海王星"
+          },
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTextMedia",
+      "zones": {
+        "title": "長久留存的腳印",
+        "text": "月球上沒有風，也沒有雨：*1969 年*太空人留下的腳印至今仍在那裡。"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/bootprint.webp"
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "哪些行星有光環？",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/saturn.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "四顆巨行星都有光環，只是土星的光環最明亮。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "土星",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "金星",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "天王星",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "海王星",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "2021 年 2 月登陸火星的 NASA 探測車叫什麼名字？",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/perseverance.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 12,
+          "data": {
+            "text": "它的名字是永不放棄的人所具備的特質。",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "毅力號帶著小型直升機「機智號」一同抵達，這是第一架在其他行星上飛行的直升機。"
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "毅力號",
+        "Perseverance",
+        "Percy"
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "哪顆行星是「躺著」自轉的？",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 12,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "它的自轉軸傾斜約 98°，可能源自一次巨大的撞擊。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "土星",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "火星",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "海王星",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "天王星",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "冥王星至今在官方分類中仍是行星。",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "自 2006 年起，天文學家將它歸為矮行星。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "正確",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "錯誤",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "太陽系的年齡有多大？",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/sun.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "46 億年，這是依據最古老的隕石測定的。宇宙的年齡是它的三倍。"
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "4600 萬年",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "4.6 億年",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "46 億年",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "138 億年",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "你的火箭準備好了。你要去哪裡？",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "去月球漫步",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "去火星生活",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "去看土星的光環",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "我留在地球",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "這是一個人的一小步，卻是人類的一大步。",
+        "source": "尼爾·阿姆斯壯，於月球，1969 年 7 月"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/saturn-eclipse.webp": {
+      "name": "saturn-eclipse.webp",
+      "alt": "被太陽從背後照亮的土星及其光環",
+      "credit": "NASA / JPL-Caltech / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/jupiter.webp": {
+      "name": "jupiter.webp",
+      "alt": "有棕白相間條紋和一個大紅斑的巨行星",
+      "credit": "NASA, ESA, and A. Simon (Goddard Space Flight Center) · Public domain · Wikimedia Commons"
+    },
+    "media/mercury.webp": {
+      "name": "mercury.webp",
+      "alt": "布滿隕石坑的灰褐色球體",
+      "credit": "NASA / Johns Hopkins University Applied Physics Laboratory · Public domain · Wikimedia Commons"
+    },
+    "media/neptune.webp": {
+      "name": "neptune.webp",
+      "alt": "深藍色球體，上面有一塊暗斑和幾縷白雲",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+    },
+    "media/mars.webp": {
+      "name": "mars.webp",
+      "alt": "一條長長的峽谷橫貫其上的赭色球體",
+      "credit": "NASA / USGS · Public domain · Wikimedia Commons"
+    },
+    "media/uranus.webp": {
+      "name": "uranus.webp",
+      "alt": "光滑的淡藍色球體",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/earthrise.webp": {
+      "name": "earthrise.webp",
+      "alt": "地球從月球灰色的地平線上升起",
+      "credit": "NASA / Bill Anders · Public domain · Wikimedia Commons"
+    },
+    "media/bootprint.webp": {
+      "name": "bootprint.webp",
+      "alt": "月球灰色塵土上的一個靴印",
+      "credit": "NASA / Buzz Aldrin · Public domain · Wikimedia Commons"
+    },
+    "media/saturn.webp": {
+      "name": "saturn.webp",
+      "alt": "從上方看到的土星及其寬闊的光環",
+      "credit": "NASA / JPL / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/perseverance.webp": {
+      "name": "perseverance.webp",
+      "alt": "塵土飛揚的平原上的一輛輪式探測車，前方有一架小型直升機",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/sun.webp": {
+      "name": "sun.webp",
+      "alt": "偽色的太陽，表面布滿亮斑",
+      "credit": "NASA/SDO (AIA) · Public domain · Wikimedia Commons"
+    }
+  }
+}

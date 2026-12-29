@@ -1,0 +1,638 @@
+{
+  "format": "quizdock/quiz",
+  "version": 12,
+  "quiz": {
+    "title": "Il sistema solare",
+    "slug": "solar-system-it",
+    "description": "Quiz di esempio: i pianeti, le lune e l’esplorazione dello spazio.",
+    "language": "it",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "astronomy"
+    ],
+    "domain": "science",
+    "audience": "everyone",
+    "difficulty": "medium",
+    "revision": 3,
+    "feedbackEnabled": true,
+    "cover": "media/saturn-eclipse.webp"
+  },
+  "steps": [
+    {
+      "type": "slide",
+      "layout": "welcome",
+      "zones": {
+        "title": "{title}",
+        "text": "Otto pianeti, una stella e centinaia di lune. *Tre, due, uno…*"
+      },
+      "background": {
+        "image": "media/saturn-eclipse.webp",
+        "textTone": "light"
+      },
+      "textOutline": true
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Ecco il pianeta più grande del sistema solare. Qual è?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/jupiter.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Giove è così grande che al suo interno starebbero più di 1300 Terre."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saturno",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Giove",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        },
+        {
+          "text": "Nettuno",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Marte",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Venere è più calda di Mercurio, anche se è più lontana dal Sole.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "La sua densa atmosfera trattiene il calore: circa 465 °C al suolo, di giorno e di notte."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Vero",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Falso",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "ordering",
+      "prompt": "Metti in ordine questi pianeti partendo dal Sole.",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "options": [
+        {
+          "text": "Terra",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "correctOrderIndex": 1
+        },
+        {
+          "text": "Urano",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "correctOrderIndex": 3
+        },
+        {
+          "text": "Mercurio",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false,
+          "correctOrderIndex": 0
+        },
+        {
+          "text": "Giove",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false,
+          "correctOrderIndex": 2
+        }
+      ]
+    },
+    {
+      "type": "image_choice",
+      "prompt": "Quale di questi pianeti è Marte?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Marte deve il suo colore all’ossido di ferro, cioè alla ruggine."
+          }
+        }
+      ],
+      "options": [
+        {
+          "media": "media/mercury.webp",
+          "alt": "Un globo grigio-marrone coperto di crateri",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "media": "media/neptune.webp",
+          "alt": "Un globo blu intenso con una macchia scura e sottili nubi bianche",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "media": "media/mars.webp",
+          "alt": "Un globo ocra attraversato da un lungo canyon",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "media": "media/uranus.webp",
+          "alt": "Un globo azzurro pallido e liscio",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quanto dista in media la Luna dalla Terra, in chilometri?",
+      "mediaPosition": "right",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "closest",
+        "numericValue": 384400,
+        "numericTolerance": 20000
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/earthrise.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 15,
+          "data": {
+            "text": "Servirebbero circa trenta Terre in fila per colmare la distanza. La Terra è larga 12 742 km.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "384 400 km: gli astronauti dell’Apollo impiegavano tre giorni per arrivarci."
+          }
+        }
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Abbina ogni luna al suo pianeta.",
+      "config": {
+        "timeLimitS": 40,
+        "pointsMode": "standard",
+        "scoring": "partial"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Titano, la luna più grande di Saturno, è più grande del pianeta Mercurio."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Titano",
+          "fields": {
+            "match": "Saturno"
+          },
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Europa",
+          "fields": {
+            "match": "Giove"
+          },
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Fobos",
+          "fields": {
+            "match": "Marte"
+          },
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Tritone",
+          "fields": {
+            "match": "Nettuno"
+          },
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "titleTextMedia",
+      "zones": {
+        "title": "Impronte che durano",
+        "text": "Sulla Luna non c’è né vento né pioggia: le impronte degli astronauti del *1969* sono ancora lì."
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true,
+      "mediaPosition": "bottom",
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/bootprint.webp"
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": "Quali di questi pianeti hanno gli anelli?",
+      "mediaPosition": "top",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/saturn.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Tutti e quattro i pianeti giganti hanno anelli. Quelli di Saturno sono semplicemente i più luminosi."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saturno",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": true
+        },
+        {
+          "text": "Venere",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "Urano",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "Nettuno",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "text_input",
+      "prompt": "Come si chiama il rover della NASA atterrato su Marte nel febbraio 2021?",
+      "mediaPosition": "behind",
+      "config": {
+        "timeLimitS": 30,
+        "pointsMode": "standard",
+        "scoring": "lenient"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/perseverance.webp"
+        },
+        {
+          "kind": "hint",
+          "offsetS": 12,
+          "data": {
+            "text": "Il suo nome è la qualità di chi non si arrende mai.",
+            "penaltyPct": 25
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Perseverance è arrivato con un piccolo elicottero, Ingenuity, il primo a volare su un altro pianeta."
+          }
+        }
+      ],
+      "acceptedAnswers": [
+        "Perseveranza",
+        "Perseverance",
+        "Percy"
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Quale pianeta ruota sdraiato su un fianco?",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "fifty",
+          "offsetS": 12,
+          "data": {
+            "penaltyPct": 50
+          }
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Il suo asse è inclinato di circa 98°, forse a causa di un’enorme collisione."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Saturno",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Marte",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false,
+          "struck": true
+        },
+        {
+          "text": "Nettuno",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Urano",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "true_false",
+      "prompt": "Plutone è ancora ufficialmente un pianeta.",
+      "config": {
+        "timeLimitS": 10,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "Dal 2006 gli astronomi lo classificano come pianeta nano."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Vero",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "Falso",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "type": "single_choice",
+      "prompt": "Quanti anni ha il sistema solare?",
+      "mediaPosition": "left",
+      "config": {
+        "timeLimitS": 20,
+        "pointsMode": "double",
+        "scoring": "standard"
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "visual": "media/sun.webp"
+        },
+        {
+          "kind": "explanation",
+          "data": {
+            "text": "4,6 miliardi di anni, in base ai meteoriti più antichi. L’Universo è tre volte più vecchio."
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "46 milioni di anni",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "460 milioni di anni",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "4,6 miliardi di anni",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": true
+        },
+        {
+          "text": "13,8 miliardi di anni",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "poll",
+      "prompt": "Il tuo razzo è pronto. Dove vai?",
+      "config": {
+        "timeLimitS": 15,
+        "pointsMode": "standard",
+        "scoring": "standard"
+      },
+      "options": [
+        {
+          "text": "A passeggio sulla Luna",
+          "color": "green",
+          "shape": "square",
+          "isCorrect": false
+        },
+        {
+          "text": "A vivere su Marte",
+          "color": "red",
+          "shape": "triangle",
+          "isCorrect": false
+        },
+        {
+          "text": "A vedere gli anelli di Saturno",
+          "color": "blue",
+          "shape": "diamond",
+          "isCorrect": false
+        },
+        {
+          "text": "Resto sulla Terra",
+          "color": "yellow",
+          "shape": "circle",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "layout": "quote",
+      "zones": {
+        "text": "Questo è un piccolo passo per un uomo, ma un balzo gigantesco per l’umanità.",
+        "source": "Neil Armstrong, sulla Luna, luglio 1969"
+      },
+      "background": {
+        "gradient": {
+          "angle": 135,
+          "colors": [
+            "#1e1b4b",
+            "#020617"
+          ]
+        },
+        "textTone": "light"
+      },
+      "textOutline": true
+    }
+  ],
+  "media": {
+    "media/saturn-eclipse.webp": {
+      "name": "saturn-eclipse.webp",
+      "alt": "Saturno e i suoi anelli, illuminati da dietro dal Sole",
+      "credit": "NASA / JPL-Caltech / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/jupiter.webp": {
+      "name": "jupiter.webp",
+      "alt": "Un pianeta gigante a bande marroni e bianche, con una grande macchia rossa",
+      "credit": "NASA, ESA, and A. Simon (Goddard Space Flight Center) · Public domain · Wikimedia Commons"
+    },
+    "media/mercury.webp": {
+      "name": "mercury.webp",
+      "alt": "Un globo grigio-marrone coperto di crateri",
+      "credit": "NASA / Johns Hopkins University Applied Physics Laboratory · Public domain · Wikimedia Commons"
+    },
+    "media/neptune.webp": {
+      "name": "neptune.webp",
+      "alt": "Un globo blu intenso con una macchia scura e sottili nubi bianche",
+      "credit": "NASA · Public domain · Wikimedia Commons"
+    },
+    "media/mars.webp": {
+      "name": "mars.webp",
+      "alt": "Un globo ocra attraversato da un lungo canyon",
+      "credit": "NASA / USGS · Public domain · Wikimedia Commons"
+    },
+    "media/uranus.webp": {
+      "name": "uranus.webp",
+      "alt": "Un globo azzurro pallido e liscio",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/earthrise.webp": {
+      "name": "earthrise.webp",
+      "alt": "La Terra che sorge sopra l’orizzonte grigio della Luna",
+      "credit": "NASA / Bill Anders · Public domain · Wikimedia Commons"
+    },
+    "media/bootprint.webp": {
+      "name": "bootprint.webp",
+      "alt": "L’impronta di uno stivale nella polvere grigia della Luna",
+      "credit": "NASA / Buzz Aldrin · Public domain · Wikimedia Commons"
+    },
+    "media/saturn.webp": {
+      "name": "saturn.webp",
+      "alt": "Saturno e i suoi ampi anelli, visti dall’alto",
+      "credit": "NASA / JPL / Space Science Institute · Public domain · Wikimedia Commons"
+    },
+    "media/perseverance.webp": {
+      "name": "perseverance.webp",
+      "alt": "Un rover su ruote in una pianura polverosa, con un piccolo elicottero davanti",
+      "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+    },
+    "media/sun.webp": {
+      "name": "sun.webp",
+      "alt": "Il Sole in falsi colori, con la superficie punteggiata di macchie luminose",
+      "credit": "NASA/SDO (AIA) · Public domain · Wikimedia Commons"
+    }
+  }
+}

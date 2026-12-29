@@ -1,6 +1,6 @@
 # QuizDock sample quizzes
 
-The sample quizzes that ship with [QuizDock](https://github.com/quizdock/quizdock), published as a collection of the QuizDock community store.
+The sample quizzes that ship with [QuizDock](https://github.com/quizdock/quizdock), and quizzes on general subjects in every language of its interface, published as a collection of the QuizDock community store.
 
 ## Publish your own quizzes and themes
 
@@ -10,6 +10,24 @@ This repository shows what a collection looks like. To create yours:
 2. Put your quizzes in `quizzes/` and your themes in `themes/`, as exported from QuizDock.
 3. Follow [the guide](https://github.com/quizdock/quizdock-store/blob/main/CONTRIBUTING.md) to register your collection.
 
-## About this repository
+## The quizzes that ship with QuizDock
 
-It is a generated copy. The quizzes live in QuizDock's repository, under [`apps/backend/samples`](https://github.com/quizdock/quizdock/tree/main/apps/backend/samples): propose changes there.
+The `discover-*` folders are generated copies. They live in QuizDock's repository, under [`apps/backend/samples`](https://github.com/quizdock/quizdock/tree/main/apps/backend/samples): propose changes there.
+
+## The quizzes in several languages
+
+They live here, one folder each in `sources/`, and `quizzes/` holds one quiz per language built from them:
+
+- `quiz.json` is the quiz in English, `media/` its pictures and sounds, `preview.webp` its picture in the store, `sources.json` where each file comes from.
+- `steps.json` names the steps, in their order.
+- `locales/<language>.json` holds the texts. To correct a translation, or add a language, this is the only file to touch.
+
+After a change, raise `revision` in `quiz.json`, then build and check with Node.js 24:
+
+```sh
+node tools/build.mjs --texts
+node tools/build.mjs
+node --test tools/*.test.mjs
+```
+
+The first command writes `locales/en.json` again, for a change to the English quiz. Tags stay in English, and the English answers stay accepted in every language.

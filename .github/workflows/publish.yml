@@ -4,7 +4,7 @@ name: Publish
 on:
   push:
     branches: [main]
-    paths: ['quizzes/**', 'themes/**', '.github/workflows/publish.yml']
+    paths: ['quizzes/**', 'themes/**', 'sources/**', 'tools/**', '.github/workflows/publish.yml']
   workflow_dispatch:
 
 permissions:
@@ -19,4 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node tools/build.mjs --check
+      - run: node --test tools/*.test.mjs
       - uses: quizdock/quizdock-store/publish-action@main
