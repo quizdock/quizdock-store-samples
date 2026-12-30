@@ -14,6 +14,10 @@ This repository shows what a collection looks like. To create yours:
 
 The `discover-*` folders are generated copies. They live in QuizDock's repository, under [`apps/backend/samples`](https://github.com/quizdock/quizdock/tree/main/apps/backend/samples): propose changes there.
 
+## The selections
+
+`selections/` holds two lists of the country quizzes, in order: *A tour of Europe*, with a picture of its own, and *Around the world*, shown by the pictures of its quizzes. A selection names its quizzes (`./discover-france`) and holds no copy of them.
+
 ## The quizzes in several languages
 
 They live here, one folder each in `sources/`, and `quizzes/` holds one quiz per language built from them:

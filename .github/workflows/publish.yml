@@ -1,10 +1,10 @@
-# Publishes the sample quizzes for the QuizDock community store.
+# Publishes the sample quizzes and selections for the QuizDock community store.
 name: Publish
 
 on:
   push:
     branches: [main]
-    paths: ['quizzes/**', 'themes/**', 'sources/**', 'tools/**', '.github/workflows/publish.yml']
+    paths: ['quizzes/**', 'themes/**', 'selections/**', 'sources/**', 'tools/**', '.github/workflows/publish.yml']
   workflow_dispatch:
 
 permissions:

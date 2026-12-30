@@ -1,0 +1,37 @@
+{
+  "format": "quizdock/selection",
+  "version": 1,
+  "slug": "around-the-world",
+  "revision": 1,
+  "name": "Around the world",
+  "description": "From Brazil to Japan: five countries, five quizzes.",
+  "language": "en",
+  "updatedAt": "2026-12-30T12:00:00Z",
+  "quizzes": [
+    {
+      "quiz": "./discover-brazil",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-turkiye",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-india",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-china",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-japan",
+      "mode": "manual",
+      "autoStart": true
+    }
+  ]
+}

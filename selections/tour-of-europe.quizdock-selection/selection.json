@@ -1,0 +1,37 @@
+{
+  "format": "quizdock/selection",
+  "version": 1,
+  "slug": "tour-of-europe",
+  "revision": 1,
+  "name": "A tour of Europe",
+  "description": "From Lisbon to Berlin: five countries, five quizzes.",
+  "language": "en",
+  "updatedAt": "2026-12-30T12:00:00Z",
+  "quizzes": [
+    {
+      "quiz": "./discover-portugal",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-spain",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-france",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-italy",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "./discover-germany",
+      "mode": "manual",
+      "autoStart": true
+    }
+  ]
+}
