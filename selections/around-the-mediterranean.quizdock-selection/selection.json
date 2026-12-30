@@ -1,0 +1,32 @@
+{
+  "format": "quizdock/selection",
+  "version": 1,
+  "slug": "around-the-mediterranean",
+  "revision": 1,
+  "name": "Around the Mediterranean",
+  "description": "From Spain to Türkiye: four countries, four quizzes.",
+  "language": "en",
+  "updatedAt": "2026-12-30T16:57:06.656Z",
+  "quizzes": [
+    {
+      "quiz": "github.com/quizdock/discover-spain",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "github.com/quizdock/discover-france",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "github.com/quizdock/discover-italy",
+      "mode": "manual",
+      "autoStart": true
+    },
+    {
+      "quiz": "github.com/quizdock/discover-turkiye",
+      "mode": "manual",
+      "autoStart": true
+    }
+  ]
+}
