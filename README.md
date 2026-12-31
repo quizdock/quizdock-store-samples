@@ -16,7 +16,7 @@ The `discover-*` folders are generated copies. They live in QuizDock's repositor
 
 ## The selections
 
-`selections/` holds lists of the country quizzes, in order: *A tour of Europe*, with a picture of its own, *Around the world* and *Around the Mediterranean*, shown by the pictures of their quizzes. A selection names its quizzes, by their short name (`./discover-france`) or their id in the store (`github.com/quizdock/discover-france`, as QuizDock writes those installed from it), and holds no copy of them.
+`selections/` holds lists of the country quizzes, in order: *A tour of Europe*, with a picture of its own, *Around the world* and *Around the Mediterranean*, shown by the pictures of their quizzes. A selection names its quizzes, by their short name (`./discover-france`) or their address in the store (`github.com/quizdock/quizdock-store-samples/discover-france`, as QuizDock writes those installed from it), and holds no copy of them.
 
 ## The quizzes in several languages
 
